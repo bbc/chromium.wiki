@@ -4,3 +4,4 @@ For more general information, visit the [PX Confluence pages](https://confluence
 
 ## Contents
 * [Checking out and building Chromium](https://github.com/bbc/chromium/wiki/Checking-out-and-building-Chromium)
+* [Repository structure](https://github.com/bbc/chromium/wiki/Repository-structure)
