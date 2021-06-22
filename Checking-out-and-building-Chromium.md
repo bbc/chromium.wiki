@@ -46,13 +46,15 @@ Building V4L2 support for the Raspberry Pi requires a custom sysroot hosted in [
 ```
 
 ### minigbm
-If building for the Raspberry Pi, you may need to check out `bbc/minigbm`. For the latest Chromium v88, check out the `px-rpi-v88` branch:
+If building for the Raspberry Pi, you may need to check out `bbc/minigbm`. E.g. for Chromium v88, check out the `px-rpi-v88` branch:
 ```shell
 /path/to/chromium/src/third_party/minigbm/src $ git remote add bbc https://github.com/bbc/minigbm.git
 /path/to/chromium/src/third_party/minigbm/src $ git fetch bbc
 /path/to/chromium/src/third_party/minigbm/src $ git checkout bbc/px-rpi-v88
 ```
 When next running `gclient sync`, you may need to stash changes to minigbm, or check out `bbc/minigbm` again. Alternatively, try altering the configuration in `//.gclient_entries`.
+
+**N.B.: The current release, v89, does not require any modifications to minigbm as all changes have been merged upstream. You can leave the `src/third_party/minigbm` directory as-is.**
 
 ## Install build dependencies
 We now need to run `install-build-deps.sh` to ensure our build machine has all the necessary dependencies. If building for the Raspberry Pi, you will need to install the additional ARM dependencies:
